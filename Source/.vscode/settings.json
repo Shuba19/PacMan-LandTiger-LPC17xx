@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "*.embeddedhtml": "html",
+        "touchpanel.h": "c",
+        "timer.h": "c",
+        "startingscene.h": "c"
+    }
+}
